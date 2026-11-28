@@ -1,16 +1,16 @@
 {
   "clock": {
-    "versionCode": 46,
-    "versionName": "7.0.0-dev17",
-    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.0.0-dev17_r3.0.0-dev17/ZEKR_CLOCK.apk",
-    "sha256": "34e330cab2fb0227019beb80a182617fa70ed0bb8d96edc73f61ec977bd36c53",
-    "notes": "dev17"
+    "versionCode": 47,
+    "versionName": "7.0.0-dev18",
+    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.0.0-dev18_r3.0.0-dev18/ZEKR_CLOCK.apk",
+    "sha256": "be6054749aaf62a9f7210d065d175b139c42b2566968cebf2aec3dd80d15d38a",
+    "notes": "dev18"
   },
   "remote": {
-    "versionCode": 32,
-    "versionName": "3.0.0-dev17",
-    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.0.0-dev17_r3.0.0-dev17/ZEKR_REMOTE.apk",
-    "sha256": "a86eef488b7fbf32f7b9e935a5ca47941d5fca0c886f7972ce97dbd6e0f19333",
-    "notes": "dev17"
+    "versionCode": 33,
+    "versionName": "3.0.0-dev18",
+    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.0.0-dev18_r3.0.0-dev18/ZEKR_REMOTE.apk",
+    "sha256": "25363f6886b18b41013fb5513a9c663073ee19d3589d51725e37cab480f08916",
+    "notes": "dev18"
   }
 }

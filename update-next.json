@@ -3,14 +3,14 @@
     "versionCode": 58,
     "versionName": "7.0.0",
     "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.0.0_r3.0.0/ZEKR_CLOCK.apk",
-    "sha256": "e74fbce745f77e203218df30e6fb6430dd0b7b88de30ec7fa387efdc0fcb3d3c",
-    "notes": "7.0.0-rc3"
+    "sha256": "5159faf7911c9088e76d5956facd26f387387b1eb3e7cc2390c01a04fef5702a",
+    "notes": "Run workflow"
   },
   "remote": {
     "versionCode": 37,
     "versionName": "3.0.0",
     "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.0.0_r3.0.0/ZEKR_REMOTE.apk",
-    "sha256": "686bb3265065f7378256803df3d35bc871bb47a56f07ada39898ce65a00860cf",
-    "notes": "7.0.0-rc3"
+    "sha256": "265d497a537c66729df263e7c5bd0fc9e7b652f47524ca25dd8e497dfe051cd5",
+    "notes": "Run workflow"
   }
 }

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="prayer_am">AM</string>
+    <string name="prayer_pm">PM</string>
+    <string name="hijri_date_fmt">%1$d %2$s %3$d AH</string>
+    <string name="hijri_tomorrow">Tomorrow: %1$s</string>
+    <string name="hijri_in_days">%1$d days until %2$s</string>
+    <string name="occ_date_greg">%1$d %2$s — at %3$d:%4$02d</string>
+    <string name="occ_date_hijri">%1$d %2$s (Hijri) — at %3$d:%4$02d</string>
+    <string-array name="prayer_names6">
+        <item>Fajr</item><item>Sunrise</item><item>Dhuhr</item><item>Asr</item><item>Maghrib</item><item>Isha</item>
+    </string-array>
+    <string-array name="hijri_months">
+        <item>Muharram</item><item>Safar</item><item>Rabi al-Awwal</item><item>Rabi al-Thani</item><item>Jumada al-Awwal</item><item>Jumada al-Thani</item>
+        <item>Rajab</item><item>Shaban</item><item>Ramadan</item><item>Shawwal</item><item>Dhul Qadah</item><item>Dhul Hijjah</item>
+    </string-array>
+    <string-array name="hijri_events">
+        <item>Ramadan</item><item>Eid al-Fitr</item><item>Day of Arafah</item><item>Eid al-Adha</item><item>Islamic New Year</item><item>Mawlid al-Nabi</item><item>Isra and Miraj</item>
+    </string-array>
+    <string-array name="hijri_events_today">
+        <item>Ramadan Kareem</item><item>Eid al-Fitr Mubarak</item><item>Today is the Day of Arafah</item><item>Eid al-Adha Mubarak</item><item>Happy Islamic New Year</item><item>Mawlid al-Nabi</item><item>Isra and Miraj anniversary</item>
+    </string-array>
+    <string-array name="greg_months">
+        <item>January</item><item>February</item><item>March</item><item>April</item><item>May</item><item>June</item>
+        <item>July</item><item>August</item><item>September</item><item>October</item><item>November</item><item>December</item>
+    </string-array>
+    <string-array name="weekdays">
+        <item>Sunday</item><item>Monday</item><item>Tuesday</item><item>Wednesday</item><item>Thursday</item><item>Friday</item><item>Saturday</item>
+    </string-array>
+    <string name="tv_default_prayer">Dhuhr</string>
+    <string name="tv_adhan_fmt">It is time for %1$s prayer</string>
+    <string name="tv_greet_name">Greeting</string>
+    <string name="tv_greet_msg">Wishing you all the best</string>
+    <string name="next_prayer_fmt">%1$s in %2$s</string>
+    <string name="dur_hm">%1$dh %2$dm</string>
+    <string name="dur_min">%1$d min</string>
+    <string-array name="clock_presets">
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+        <item>XL</item>
+        <item>XXL</item>
+    </string-array>
+    <string name="wx_clear">Clear</string>
+    <string name="wx_partly">Partly cloudy</string>
+    <string name="wx_cloudy">Cloudy</string>
+    <string name="wx_fog">Fog</string>
+    <string name="wx_rain">Rain</string>
+    <string name="wx_snow">Snow</string>
+    <string name="wx_showers">Showers</string>
+    <string name="wx_storm">Thunderstorm</string>
+</resources>

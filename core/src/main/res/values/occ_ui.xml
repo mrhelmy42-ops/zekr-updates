@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="oc_title">المناسبات الخاصة والتهاني</string>
+    <string name="oc_add">➕ إضافة مناسبة جديدة</string>
+    <string name="oc_now">إظهار تهنئة الآن فورًا</string>
+    <string name="oc_empty">لسه مفيش مناسبات</string>
+    <string name="oc_test">جرّب دلوقتي</string>
+    <string name="oc_edit">تعديل</string>
+    <string name="oc_photo">اختيار صورة (فلاشة / ذاكرة)</string>
+    <string name="oc_del">حذف</string>
+    <string name="oc_del_q">تحذف المناسبة دي؟</string>
+    <string name="oc_name">الاسم</string>
+    <string name="oc_msg">نص التهنئة</string>
+    <string name="oc_day">اليوم (1–31)</string>
+    <string name="oc_month">الشهر (1–12)</string>
+    <string name="oc_hour">الساعة (0–23)</string>
+    <string name="oc_greg">تاريخ ميلادي</string>
+    <string name="oc_hijri">تاريخ هجري</string>
+    <string name="oc_photo_ok">الصورة اتحفظت ✓</string>
+    <string name="oc_photo_fail">الصورة ماتحفظتش</string>
+    <string name="oc_no_picker">مفيش متصفّح ملفات على الجهاز — ارفع الصورة من تطبيق الريموت</string>
+    <string name="oc_need_service">شغّل الساعة الأول علشان التجربة تظهر</string>
+    <string name="row_test_adhan">تجربة إشعار حان موعد الصلاة</string>
+    <string name="row_start_saver">تشغيل حافظ الشاشة الآن</string>
+    <string name="row_saver_tip">اختصار سريع: اختار زرار من أزرار الريموت (زرار الميديا) وعدد الضغطات في البنود اللي تحت، وخلّي إجرائه «تشغيل حافظ الشاشة» — بيشتغل من غير خدمة إمكانية الوصول. أزرار Back/OK محتاجة الخدمة. وفي بديل: زرار «شغّل حافظ الشاشة الآن» في تطبيق الريموت أو الزرار اللي تحت.</string>
+    <string name="oc_minute">الدقيقة (0–59)</string>
+    <string name="oc_photo_phone">من الموبايل / الذاكرة</string>
+    <string name="oc_photo_flash">من الفلاشة (USB)</string>
+    <string name="oc_pick_title">اختيار الصورة</string>
+</resources>

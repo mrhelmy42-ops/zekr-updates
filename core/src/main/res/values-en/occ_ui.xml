@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="oc_title">Special occasions and greetings</string>
+    <string name="oc_add">➕ Add new occasion</string>
+    <string name="oc_now">Show a greeting now</string>
+    <string name="oc_empty">No occasions yet</string>
+    <string name="oc_test">Test now</string>
+    <string name="oc_edit">Edit</string>
+    <string name="oc_photo">Choose photo (USB / storage)</string>
+    <string name="oc_del">Delete</string>
+    <string name="oc_del_q">Delete this occasion?</string>
+    <string name="oc_name">Name</string>
+    <string name="oc_msg">Greeting text</string>
+    <string name="oc_day">Day (1–31)</string>
+    <string name="oc_month">Month (1–12)</string>
+    <string name="oc_hour">Hour (0–23)</string>
+    <string name="oc_greg">Gregorian date</string>
+    <string name="oc_hijri">Hijri date</string>
+    <string name="oc_photo_ok">Photo saved ✓</string>
+    <string name="oc_photo_fail">Could not save the photo</string>
+    <string name="oc_no_picker">No file browser on this device — upload the photo from the remote app</string>
+    <string name="oc_need_service">Start the clock first so the test can show</string>
+    <string name="row_test_adhan">Test prayer-time notice</string>
+    <string name="row_start_saver">Start screensaver now</string>
+    <string name="row_saver_tip">Quick shortcut: pick a remote (media) key and the press count below, and set its action to "Start screensaver" — works without the accessibility service. Back/OK keys need that service. Alternatives: the "Start screensaver now" button in the remote app, or the button below.</string>
+    <string name="oc_minute">Minute (0–59)</string>
+    <string name="oc_photo_phone">From phone / storage</string>
+    <string name="oc_photo_flash">From USB flash drive</string>
+    <string name="oc_pick_title">Choose photo</string>
+</resources>

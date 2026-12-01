@@ -1,16 +1,16 @@
 {
   "clock": {
-    "versionCode": 60,
+    "versionCode": 58,
     "versionName": "7.0.0",
     "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.0.0_r3.0.0/ZEKR_CLOCK.apk",
-    "sha256": "9c3fa95e1c77a12d4a67ea9e43a2050708ed4a8dbc178334475ff5d7b9def8a0",
-    "notes": "\u0627\u0644\u0625\u0635\u062f\u0627\u0631 \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a 7.0.0 (60) \u0648\u0627\u0644\u0631\u064a\u0645\u0648\u062a 3.0.0 (39) - \u0627\u0644\u062a\u0635\u0645\u064a\u0645 \u0627\u0644\u0630\u0647\u0628\u064a \u0627\u0644\u0645\u0644\u0643\u064a \u0627\u0644\u0641\u062e\u0645"
+    "sha256": "47c684af10c872867cc9a5d4e1d3e109eb39046f9fed66c93c995870da0e81ea",
+    "notes": "\u0627\u0644\u0639\u0648\u062f\u0629 \u0644\u0644\u0625\u0635\u062f\u0627\u0631 \u0627\u0644\u0645\u0633\u062a\u0642\u0631 \u0627\u0644\u0646\u0638\u064a\u0641 7.0.0 (58) \u0648\u0627\u0644\u0631\u064a\u0645\u0648\u062a 3.0.0 (37)"
   },
   "remote": {
-    "versionCode": 39,
+    "versionCode": 37,
     "versionName": "3.0.0",
     "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.0.0_r3.0.0/ZEKR_REMOTE.apk",
-    "sha256": "86439124ba521f09dcff29b7aa93e42c85281d3cd0e64b4b3c350342b41f0daa",
-    "notes": "\u0627\u0644\u0625\u0635\u062f\u0627\u0631 \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a 7.0.0 (60) \u0648\u0627\u0644\u0631\u064a\u0645\u0648\u062a 3.0.0 (39) - \u0627\u0644\u062a\u0635\u0645\u064a\u0645 \u0627\u0644\u0630\u0647\u0628\u064a \u0627\u0644\u0645\u0644\u0643\u064a \u0627\u0644\u0641\u062e\u0645"
+    "sha256": "679fbf0b86dff68cc2086a91caf77446c15810359f7aeba3b6d345145d5f707d",
+    "notes": "\u0627\u0644\u0639\u0648\u062f\u0629 \u0644\u0644\u0625\u0635\u062f\u0627\u0631 \u0627\u0644\u0645\u0633\u062a\u0642\u0631 \u0627\u0644\u0646\u0638\u064a\u0641 7.0.0 (58) \u0648\u0627\u0644\u0631\u064a\u0645\u0648\u062a 3.0.0 (37)"
   }
 }

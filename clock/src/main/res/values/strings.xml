@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">ZEKR CLOCK</string>
+    <string name="island_prayer">حان موعد الصلاة · %1$s</string>
+    <string name="clock_start">تشغيل الساعة</string>
+    <string name="clock_stop">إيقاف الساعة</string>
+    <string name="clock_perm_needed">فعّل «الظهور فوق التطبيقات» للتطبيق ثم ارجع</string>
+    <string name="clock_perm_help">افتح إعدادات الجهاز ← التطبيقات ← ZEKR CLOCK ← الظهور فوق التطبيقات</string>
+    <string name="clock_notif_text">الساعة شغّالة</string>
+    <string name="clock_test_dhikr">تجربة ذكر</string>
+    <string name="clock_test_adhan">تجربة أذان</string>
+    <string name="clock_test_greet">تجربة تهنئة</string>
+    <string name="clock_test_need">شغّل الساعة الأول (وفعّل إذن الظهور فوق التطبيقات)</string>
+    <string name="clock_battery">استثناء توفير البطارية (يمنع قفل الساعة)</string>
+    <string name="clock_battery_help">افتح إعدادات الجهاز ← البطارية ← ZEKR CLOCK ← بدون قيود</string>
+    <string name="diag_fmt">تشخيص • إذن الظهور: %1$s • استثناء البطارية: %2$s\nإقلاع: إشارة %3$s • خدمة %4$s • ساعة %5$s\nآخر ملاحظة: %6$s</string>
+    <string name="key_service_desc">لازم تتفعّل علشان حافظ الشاشة واختصارات الريموت يشتغلوا (بتعرف آخر ضغطة زرار). ما بتقرأش أي محتوى.</string>
+    <string name="clock_test_saver">تجربة حافظ الشاشة</string>
+    <string name="clock_access">تفعيل خدمة إمكانية الوصول</string>
+    <string name="clock_access_help">افتح إعدادات الجهاز ← إمكانية الوصول ← ZEKR CLOCK</string>
+    <string name="edit_mode_move">وضع التحريك: الأسهم تحرّك الساعة</string>
+    <string name="edit_mode_size">وضع الحجم: ← → العرض ، ↑ ↓ الارتفاع</string>
+    <string name="edit_mode_wifi">وضع التحريك: الأسهم تحرّك مؤشر الشبكة</string>
+    <string name="edit_mode_wifi_size">وضع الحجم: ↑ تكبير ، ↓ تصغير</string>
+    <string name="edit_keys">OK: تبديل الوضع (تحريك / حجم)   •   رجوع: خروج (التغيير بيتحفظ لحظيًا)   •   اضغط مطوّلًا للتسريع</string>
+    <string name="a11y_already">خدمة إمكانية الوصول مفعّلة بالفعل</string>
+    <string name="a11y_enabled">اتفعّلت خدمة إمكانية الوصول</string>
+    <string name="a11y_adb_title">تفعيل إمكانية الوصول</string>
+    <string name="a11y_adb_body">الجهاز مخفي فيه قايمة إمكانية الوصول، فالتفعيل بيتم مرة واحدة بأمر adb من الكمبيوتر (أو أي أداة adb على الشبكة):\n\n١) امنح التطبيق صلاحية التفعيل الذاتي:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS\n\nوبعدها ارجع واضغط «تفعيل خدمة إمكانية الوصول» تاني، فيتفعّل لوحده.\n\nأو فعّلها مباشرة بالأمر:\nadb shell settings put secure enabled_accessibility_services %2$s\nadb shell settings put secure accessibility_enabled 1</string>
+    <string-array name="lang_names">
+        <item>تلقائي</item>
+        <item>العربية</item>
+        <item>English</item>
+    </string-array>
+    <string name="pin_fmt">🔑 PIN الريموت: %1$s   •   العنوان: %2$s:8765</string>
+    <string name="pin_title">ربط الريموت (PIN و QR)</string>
+    <string name="pin_regen">توليد PIN جديد</string>
+    <string name="pin_hint">أو اكتب PIN بإيدك (4 إلى 8 أرقام)</string>
+    <string name="pin_save">حفظ الـ PIN</string>
+    <string name="pin_bad">الـ PIN لازم يكون من 4 إلى 8 أرقام</string>
+    <string name="link_pair">امسح بكاميرا الموبايل لربط الريموت (لازم تطبيق الريموت متثبّت)</string>
+    <string name="link_apk">امسح لتنزيل تطبيق الريموت على الموبايل (نفس الواي فاي)</string>
+    <string name="link_fetch">تنزيل / تحديث تطبيق الريموت على الساعة</string>
+    <string name="link_fetching">جاري التنزيل…</string>
+    <string name="link_done">تم ✓ جاهز للموبايل</string>
+    <string name="notice_safe">⚠ الوضع الآمن شغّال بعد أعطال متكررة: الزخارف التقيلة اتقفلت مؤقتًا (الأذان والمناسبات شغّالين). بيقفل لوحده بعد دقيقة استقرار أو اخرج منه من «فحص الجهاز».</string>
+    <string name="notice_update">🔔 في تحديث جديد (%1$s). افتح الإعدادات ← التحديثات.</string>
+    <string name="hc_title">فحص الجهاز</string>
+    <string name="hc_rerun">إعادة الفحص</string>
+    <string name="hc_safe_off">الخروج من الوضع الآمن</string>
+    <string name="hc_overlay">إذن الظهور فوق التطبيقات</string>
+    <string name="hc_overlay_fix">مطلوب: فعّله للتطبيق من إعدادات النظام، من غيره الساعة مش هتظهر.</string>
+    <string name="hc_enabled">تشغيل الساعة</string>
+    <string name="hc_enabled_fix">الساعة موقوفة: اضغط «تشغيل» في الشاشة الرئيسية.</string>
+    <string name="hc_live">الساعة ظاهرة على الشاشة دلوقتي</string>
+    <string name="hc_live_fix">الساعة مش ظاهرة: شغّلها من الشاشة الرئيسية، ولو فضلت كده شوف الإذن وملاحظة الإقلاع تحت.</string>
+    <string name="hc_battery">استثناء توفير البطارية</string>
+    <string name="hc_battery_fix">مستحسن: من الشاشة الرئيسية «استثناء البطارية» علشان النظام ما يقفلش الساعة.</string>
+    <string name="hc_a11y">إمكانية الوصول (أزرار الريموت)</string>
+    <string name="hc_a11y_fix">اختياري: لازم لاختصارات الريموت فقط.</string>
+    <string name="hc_safe">الوضع الآمن</string>
+    <string name="hc_safe_fix">شغّال بعد ٣ أعطال في ٣٠ ثانية (الزخارف مقفولة بس). بيقفل لوحده بعد دقيقة، أو اضغط «الخروج من الوضع الآمن» تحت.</string>
+    <string name="hc_prayer">حساب مواقيت الصلاة</string>
+    <string name="hc_photos">صور حافظ الشاشة</string>
+    <string name="hc_boot">توقيت الإقلاع وآخر ملاحظة</string>
+    <string name="hc_log">سجل الأعطال</string>
+    <string name="hc_log_none">لا يوجد أعطال مسجّلة</string>
+    <string name="hc_ip">عنوان الريموت</string>
+    <string name="hc_server">سيرفر الريموت</string>
+    <string name="hc_server_fix">السيرفر مش شغّال: شغّل الساعة، وتأكد إن البورت 8765 مش مستعمل.</string>
+    <string name="hc_internet">الاتصال بسيرفر التحديثات</string>
+    <string name="mc_settings_d">كل خيارات الساعة والمظهر</string>
+    <string name="mc_health_d">حالة الخدمة والشبكة والمواقيت</string>
+    <string name="mc_perm">الأذونات</string>
+    <string name="mc_p_overlay">الظهور</string>
+    <string name="mc_p_battery">البطارية</string>
+    <string name="mc_p_a11y">الوصول</string>
+    <string name="mc_perm_ok">كل الأذونات تمام</string>
+    <string name="mc_link_d">PIN وQR وتنزيل التطبيق</string>
+    <string name="mc_upd_d">فحص وتنزيل نسخة جديدة</string>
+    <string name="mc_tests">تجارب العرض</string>
+    <string name="mc_tests_d">ذكر، أذان، تهنئة، حافظ</string>
+    <string name="mc_info_d">التاريخ الهجري والمواقيت</string>
+    <string name="mc_prev_d">شكل الساعة قبل التطبيق</string>
+    <string name="mc_lang">اللغة</string>
+</resources>

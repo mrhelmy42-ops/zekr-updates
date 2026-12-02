@@ -1,16 +1,16 @@
 {
   "clock": {
-    "versionCode": 19,
-    "versionName": "6.7.1",
-    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v6.7.1/ZEKR_CLOCK.apk",
-    "sha256": "",
-    "notes": "14 \u062b\u064a\u0645 \u062c\u062f\u064a\u062f (\u0628\u0642\u0648\u0627 22) + \u0625\u0635\u0644\u0627\u062d \u062d\u062f \u0627\u0644\u062b\u064a\u0645\u0627\u062a"
+    "versionCode": 67,
+    "versionName": "7.0.2",
+    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.0.2_r3.1.0/ZEKR_CLOCK.apk",
+    "sha256": "edb7466a57855c42c814bde6e4a4cb93b8cc44968622e4e251cc5026b303846a",
+    "notes": "\u0625\u0636\u0627\u0641\u0629 \u0632\u064a\u0646\u0629 \u0627\u0644\u0645\u0646\u0627\u0633\u0628\u0627\u062a \u0644\u0644\u0648\u0627\u064a \u0641\u0627\u064a\u060c \u0645\u064a\u0632\u0629 \u0623\u064a\u0646 \u0647\u0627\u062a\u0641\u064a\u060c \u062d\u0645\u0627\u064a\u0629 \u0623\u064a\u0642\u0648\u0646\u0629 \u0627\u0644\u0634\u0628\u0643\u0629 \u0645\u0646 \u0627\u0644\u0627\u062d\u062a\u0631\u0627\u0642\u060c \u0648\u062a\u062d\u062f\u064a\u062b \u0627\u0644\u0633\u0627\u0639\u0629 \u0639\u0646 \u0628\u064f\u0639\u062f"
   },
   "remote": {
-    "versionCode": 8,
-    "versionName": "2.4.1",
-    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v6.7.0/ZEKR_REMOTE.apk",
-    "sha256": "",
-    "notes": "\u062f\u0639\u0645 \u0627\u0644\u0648\u0636\u0639 \u0627\u0644\u0622\u0645\u0646"
+    "versionCode": 45,
+    "versionName": "3.1.0",
+    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.0.2_r3.1.0/ZEKR_REMOTE.apk",
+    "sha256": "644d73a7bc07c90d7e683983103fb498ca79bf971ef99b219740aa69a1df96c0",
+    "notes": "\u0625\u0636\u0627\u0641\u0629 \u0632\u064a\u0646\u0629 \u0627\u0644\u0645\u0646\u0627\u0633\u0628\u0627\u062a \u0644\u0644\u0648\u0627\u064a \u0641\u0627\u064a\u060c \u0645\u064a\u0632\u0629 \u0623\u064a\u0646 \u0647\u0627\u062a\u0641\u064a\u060c \u062d\u0645\u0627\u064a\u0629 \u0623\u064a\u0642\u0648\u0646\u0629 \u0627\u0644\u0634\u0628\u0643\u0629 \u0645\u0646 \u0627\u0644\u0627\u062d\u062a\u0631\u0627\u0642\u060c \u0648\u062a\u062d\u062f\u064a\u062b \u0627\u0644\u0633\u0627\u0639\u0629 \u0639\u0646 \u0628\u064f\u0639\u062f"
   }
 }

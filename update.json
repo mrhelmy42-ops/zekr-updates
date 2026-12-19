@@ -1,16 +1,16 @@
 {
   "clock": {
-    "versionCode": 257,
-    "versionName": "7.13.36",
-    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.13.36_r7.13.36/ON_CLOCK-7.13.36-257.apk",
-    "sha256": "0120839f285454dca20e29aa98a8cd85834503aff924b2aebeb357ea07f5add1",
-    "notes": "\u062a\u062d\u062f\u064a\u062b MOMENT 7.13.36: - \u062a\u062d\u0633\u064a\u0646 \u0627\u0633\u062a\u0642\u0631\u0627\u0631 \u0648\u0623\u062f\u0627\u0621 \u0627\u0644\u0634\u0627\u0634\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629 \u0641\u064a \u0643\u0644 \u0645\u0646 \u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0633\u0627\u0639\u0629 \u0648\u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0631\u064a\u0645\u0648\u062a."
+    "versionCode": 258,
+    "versionName": "7.13.37",
+    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.13.37_r7.13.37/ON_CLOCK-7.13.37-258.apk",
+    "sha256": "c20833d027175ee88d09a1949a4ce6b116f0452694abebc743104eb521d3fb1d",
+    "notes": "\u062a\u062d\u062f\u064a\u062b MOMENT 7.13.37: - \u062a\u062d\u0633\u064a\u0646 \u0627\u0633\u062a\u0642\u0631\u0627\u0631 \u0648\u0623\u062f\u0627\u0621 \u0627\u0644\u062a\u0637\u0628\u064a\u0642 \u0641\u064a \u0643\u0644 \u0645\u0646 \u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0633\u0627\u0639\u0629 \u0648\u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0631\u064a\u0645\u0648\u062a."
   },
   "remote": {
-    "versionCode": 257,
-    "versionName": "7.13.36",
-    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.13.36_r7.13.36/ON_REMOTE-7.13.36-257.apk",
-    "sha256": "27eafe458852ee6e01b6889ec32adc9c1f444272d9b038ddc992e60b84b9e1d3",
-    "notes": "\u062a\u062d\u062f\u064a\u062b MOMENT 7.13.36: - \u062a\u062d\u0633\u064a\u0646 \u0627\u0633\u062a\u0642\u0631\u0627\u0631 \u0648\u0623\u062f\u0627\u0621 \u0627\u0644\u0634\u0627\u0634\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629 \u0641\u064a \u0643\u0644 \u0645\u0646 \u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0633\u0627\u0639\u0629 \u0648\u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0631\u064a\u0645\u0648\u062a."
+    "versionCode": 258,
+    "versionName": "7.13.37",
+    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.13.37_r7.13.37/ON_REMOTE-7.13.37-258.apk",
+    "sha256": "361d0b6718c3fc4510a144582e4724a2cf8e590a362510e42d13667e51bafffc",
+    "notes": "\u062a\u062d\u062f\u064a\u062b MOMENT 7.13.37: - \u062a\u062d\u0633\u064a\u0646 \u0627\u0633\u062a\u0642\u0631\u0627\u0631 \u0648\u0623\u062f\u0627\u0621 \u0627\u0644\u062a\u0637\u0628\u064a\u0642 \u0641\u064a \u0643\u0644 \u0645\u0646 \u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0633\u0627\u0639\u0629 \u0648\u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0631\u064a\u0645\u0648\u062a."
   }
 }

@@ -1,16 +1,16 @@
 {
   "clock": {
-    "versionCode": 338,
-    "versionName": "7.14.17",
-    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.14.17_r7.14.17/ON_CLOCK-7.14.17-338.apk",
-    "sha256": "b9a1b24eb53f41fb81bfb3570e2b49b7da5b267cee2265247050bd7bf8a2b6d3",
-    "notes": "Release 7.14.17 (Replaces 7.14.16: 4 wallpaper sources on screensaver, reset loading flag on exception & show failure reason - Clock 338 / Remote 326)"
+    "versionCode": 341,
+    "versionName": "7.14.20",
+    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.14.20_r7.13.94/ON_CLOCK-7.14.20-341.apk",
+    "sha256": "1e06acd3ef3c94acf57989e860b6a6d4864d115599b2cfc28a6eaac7f584d501",
+    "notes": "\u062a\u062d\u062f\u064a\u062b MOMENT 7.14.20: - \u062d\u0632\u0645\u0629 \u0627\u0644\u062a\u062d\u062f\u064a\u062b \u0627\u0644\u0634\u0627\u0645\u0644\u0629 \u0644\u062a\u0639\u0632\u064a\u0632 \u0627\u0644\u0623\u062f\u0627\u0621 \u0648\u0627\u0644\u0627\u0633\u062a\u0642\u0631\u0627\u0631 \u0627\u0644\u0639\u0627\u0645 \u0648\u062a\u0637\u0648\u064a\u0631 \u062a\u062c\u0631\u0628\u0629 \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0633\u0627\u0639\u0629 \u0648\u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0631\u064a\u0645\u0648\u062a (\u0628\u0646\u0627\u0621 \u0627\u0644\u0633\u0627\u0639\u0629 341 \u00b7 \u0627\u0644\u0631\u064a\u0645\u0648\u062a 329 \u00b7 7.14.20)."
   },
   "remote": {
-    "versionCode": 326,
-    "versionName": "7.14.17",
-    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.14.17_r7.14.17/ON_REMOTE-7.14.17-326.apk",
-    "sha256": "d146d241ac6ce21bdee8bbc98b3ced2fd9513a08d523c125f971f00349736a6a",
-    "notes": "Release 7.14.17 (Replaces 7.14.16: 4 wallpaper sources on screensaver, reset loading flag on exception & show failure reason - Clock 338 / Remote 326)"
+    "versionCode": 329,
+    "versionName": "7.13.94",
+    "url": "https://github.com/mrhelmy42-ops/zekr-updates/releases/download/v7.14.20_r7.13.94/ON_REMOTE-7.13.94-329.apk",
+    "sha256": "32b714e074c81056eafa4f8db3856488fdd3a572f1cb70aacec5a86cdd668e4a",
+    "notes": "\u062a\u062d\u062f\u064a\u062b MOMENT 7.14.20: - \u062d\u0632\u0645\u0629 \u0627\u0644\u062a\u062d\u062f\u064a\u062b \u0627\u0644\u0634\u0627\u0645\u0644\u0629 \u0644\u062a\u0639\u0632\u064a\u0632 \u0627\u0644\u0623\u062f\u0627\u0621 \u0648\u0627\u0644\u0627\u0633\u062a\u0642\u0631\u0627\u0631 \u0627\u0644\u0639\u0627\u0645 \u0648\u062a\u0637\u0648\u064a\u0631 \u062a\u062c\u0631\u0628\u0629 \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0633\u0627\u0639\u0629 \u0648\u062a\u0637\u0628\u064a\u0642 \u0627\u0644\u0631\u064a\u0645\u0648\u062a (\u0628\u0646\u0627\u0621 \u0627\u0644\u0633\u0627\u0639\u0629 341 \u00b7 \u0627\u0644\u0631\u064a\u0645\u0648\u062a 329 \u00b7 7.14.20)."
   }
 }
